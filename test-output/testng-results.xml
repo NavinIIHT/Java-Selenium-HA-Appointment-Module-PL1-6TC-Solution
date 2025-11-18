@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-16T13:22:37 IST" name="Suite" finished-at="2025-09-16T13:24:38 IST" duration-ms="120064">
+    <groups>
+      <group name="sanity">
+        <method signature="appointment_testcase.verifyTitleAndURLOfTheHomePage()[pri:1, instance:testcases.appointment_testcase@60e9df3c]" name="verifyTitleAndURLOfTheHomePage" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyAppointmentModuleIsPresent()[pri:2, instance:testcases.appointment_testcase@60e9df3c]" name="verifyAppointmentModuleIsPresent" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyButtonAndTextIsPresent()[pri:3, instance:testcases.appointment_testcase@60e9df3c]" name="verifyButtonAndTextIsPresent" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.scrollToBottomVerifyFieldAndHighlight()[pri:4, instance:testcases.appointment_testcase@60e9df3c]" name="scrollToBottomVerifyFieldAndHighlight" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyPlaceholderNameOfTexboxIfTextboxIsEnabled()[pri:5, instance:testcases.appointment_testcase@60e9df3c]" name="verifyPlaceholderNameOfTexboxIfTextboxIsEnabled" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyErrorMessage()[pri:6, instance:testcases.appointment_testcase@60e9df3c]" name="verifyErrorMessage" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyEnteredDataIsPresentInTextbox()[pri:7, instance:testcases.appointment_testcase@60e9df3c]" name="verifyEnteredDataIsPresentInTextbox" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifyCheckboxIsSelectedAndDatePickerIsPresent()[pri:8, instance:testcases.appointment_testcase@60e9df3c]" name="verifyCheckboxIsSelectedAndDatePickerIsPresent" class="testcases.appointment_testcase"/>
+        <method signature="appointment_testcase.verifySuccessNotificationPopupMessage()[pri:9, instance:testcases.appointment_testcase@60e9df3c]" name="verifySuccessNotificationPopupMessage" class="testcases.appointment_testcase"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-09-16T13:22:37 IST" name="Test" finished-at="2025-09-16T13:24:38 IST" duration-ms="120064">
+      <class name="testcases.appointment_testcase">
+        <test-method is-config="true" signature="initBrowser(java.lang.String,java.lang.String)[pri:0, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:22:37 IST" name="initBrowser" finished-at="2025-09-16T13:23:00 IST" duration-ms="22471" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initBrowser -->
+        <test-method signature="verifyTitleAndURLOfTheHomePage()[pri:1, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:23:00 IST" name="verifyTitleAndURLOfTheHomePage" description="* Navigate to the URL.
+* Retrieve Title and URL of the current page.
+* Verify Title &amp; URL: Check if the title  &amp; URL matches the expected title." finished-at="2025-09-16T13:23:29 IST" duration-ms="28572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitleAndURLOfTheHomePage -->
+        <test-method signature="verifyAppointmentModuleIsPresent()[pri:2, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:23:30 IST" name="verifyAppointmentModuleIsPresent" description="* Verify that Appointment module is present or not ?
+* While trying to navigate to the Appointment Module,
+it popups the &quot;Select Counter&quot; Page 
+* Verify the &quot;Select Counter&quot; Page Name" finished-at="2025-09-16T13:23:38 IST" duration-ms="7495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAppointmentModuleIsPresent -->
+        <test-method signature="verifyButtonAndTextIsPresent()[pri:3, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:23:38 IST" name="verifyButtonAndTextIsPresent" description="On the Appointment module&#039;s &quot;New Visit&quot; Page,
+Verify the  &quot;New Patient&quot; Button is present or not ?
+If &quot;New Patient&quot; button is present, 
+then click on it.
+If it clicking on &quot;New Patient&quot; button,
+then verify the &quot;Patient Information&quot; text is present or not ?" finished-at="2025-09-16T13:24:02 IST" duration-ms="23911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyButtonAndTextIsPresent -->
+        <test-method signature="scrollToBottomVerifyFieldAndHighlight()[pri:4, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:02 IST" name="scrollToBottomVerifyFieldAndHighlight" description="On the Appointment module&#039;s New Visit Page,
+scroll to the buttom of the page.
+Then highlight the &quot;Care of Person Contact&quot; textbox as Blue color" finished-at="2025-09-16T13:24:05 IST" duration-ms="2441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scrollToBottomVerifyFieldAndHighlight -->
+        <test-method signature="verifyPlaceholderNameOfTexboxIfTextboxIsEnabled()[pri:5, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:05 IST" name="verifyPlaceholderNameOfTexboxIfTextboxIsEnabled" description="On the Appointment module&#039;s New Visit Page,
+user must be on buttom of the page.
+Then click on  &quot;Care of Person&quot; textbox and
+get the placeholder name of the &quot;Care of Person&quot; textbox.
+Then Verify the placeholder name is &quot;Care Taker Person&quot;" finished-at="2025-09-16T13:24:06 IST" duration-ms="1534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPlaceholderNameOfTexboxIfTextboxIsEnabled -->
+        <test-method signature="verifyErrorMessage()[pri:6, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:07 IST" name="verifyErrorMessage" description="On the Appointment module&#039;s &quot;New Visit&quot; page,
+validate the error message in &quot;Patient Information&quot; form&#039;s  lastname textfield
+after clicking on &quot;Print Invoice&quot; Button
+without filling any information in the form." finished-at="2025-09-16T13:24:11 IST" duration-ms="3809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyErrorMessage -->
+        <test-method signature="verifyEnteredDataIsPresentInTextbox()[pri:7, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:11 IST" name="verifyEnteredDataIsPresentInTextbox" description="On the Appointment module&#039;s &quot;New Visit&quot; page,
+Fill all given textfields which are present inside the Patient Information form.
+Validate the entered values.
+Following textboxes are :
+First Name textbox
+Middle Name textbox
+Last Name textbox.
+Age textbox.
+Phone No. textbox." finished-at="2025-09-16T13:24:14 IST" duration-ms="3628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnteredDataIsPresentInTextbox -->
+        <test-method signature="verifyCheckboxIsSelectedAndDatePickerIsPresent()[pri:8, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:15 IST" name="verifyCheckboxIsSelectedAndDatePickerIsPresent" description="On the New Visit&quot; page&#039;s &quot;Patient Information&quot; form,
+click on &quot;Have DOB ?&quot; checkbox
+and verify that the  &quot;Have DOB ?&quot; is selected or not.
+After validation verify that the &quot;Datepicker&quot; field  is coming
+after click on &quot;  &quot;Have DOB ?&quot; checkbox" finished-at="2025-09-16T13:24:17 IST" duration-ms="2294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckboxIsSelectedAndDatePickerIsPresent -->
+        <test-method signature="verifySuccessNotificationPopupMessage()[pri:9, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:17 IST" name="verifySuccessNotificationPopupMessage" description="On  the &quot;Booking OT Schedule | New Patient&quot; form&#039;s, 
+External? Checkbox must be selected.
+Click on &quot;+&quot; icon to popup the Add External Referral form
+then fill all the details (get the data from excel),
+click on all checkbox and then click on &quot;Add&quot; button
+then verify the success notifications message." finished-at="2025-09-16T13:24:37 IST" duration-ms="19334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessNotificationPopupMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.appointment_testcase@60e9df3c]" started-at="2025-09-16T13:24:37 IST" name="tearDown" finished-at="2025-09-16T13:24:38 IST" duration-ms="364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.appointment_testcase -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
